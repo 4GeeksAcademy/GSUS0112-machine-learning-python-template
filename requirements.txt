@@ -9,7 +9,12 @@ pymysql>=1.0.2
 python-dotenv>=0.20.0
 requests>=2.27.1
 scikit-learn
-seaborn>=0.12.2
+seaborn==0.13.2
 sqlalchemy>=2.0.38
 sympy>=1.10.1
 xgboost
+transformers==4.57.6
+torch==2.15.0
+huggingface-hub==0.36.2
+tokenizers==0.22.2
+safetensors==0.8.0
